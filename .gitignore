@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml
+
+# Release signing key and its passwords: keep a backup, never commit
+release.jks
+keystore.properties
+*.apk
